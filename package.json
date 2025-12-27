@@ -1,0 +1,12 @@
+{
+  "name": "phishsim-backdate",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "backdate": "node backdate-commits.js"
+  },
+  "dependencies": {
+    "moment": "^2.29.4",
+    "simple-git": "^3.19.1"
+  }
+}
